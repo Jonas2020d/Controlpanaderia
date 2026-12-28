@@ -1,0 +1,6 @@
+{
+  "name": "Obrador — Control de Panadería",
+  "description": "Sistema de control para panaderías con panel diario, inventario de insumos con descuento automático, producción de lotes, punto de venta, cierre de caja, recetas y reportes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
